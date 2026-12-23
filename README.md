@@ -14,7 +14,7 @@ D'abord alternant, aujourd'hui en CDI chez MACROSS Informatique, Mywin gère le 
 
 | Domaine | Technologies et savoir-faire |
 | --- | --- |
-| Réseau et sécurité | Cisco, Huawei, Fortinet, VLAN, Wi-Fi 6, pare-feu |
+| Réseau et sécurité | Cisco, Huawei, Fortinet, VLAN, pare-feu |
 | Serveurs et stockage | NAS Synology, maintenance de serveurs, gestion des droits d'accès |
 | Microsoft et support | Azure Active Directory (Microsoft Entra ID), support de niveau 2 |
 | Matériel et accompagnement | Montage de PC, réparation de Mac, relation client, accompagnement de techniciens |
