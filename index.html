@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Portfolio de Mywin Sok</title>
+<meta name="description" content="Portfolio de Mywin Sok, technicien réseaux à Lyon : expérience, projets notables, compétences et CV.">
+<meta property="og:title" content="Portfolio de Mywin Sok"><meta property="og:description" content="Technicien réseaux à Lyon : expérience, projets, compétences et CV."><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23474e9f' d='M0 0h16v16H0z'/%3E%3Cpath fill='%23ffd23f' d='M3 4h2v1h1v1h1v1h2V6h1V5h1V4h2v8h-2V8h-1v1H9v1H7V9H6V8H5v4H3z'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Pixelify+Sans:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15172e);--ink:light-dark(#1d1f3d,#eeeefa);--soft:light-dark(#50536f,#b9bbd8);--line:light-dark(#1d1f3d,#5d62a0);--blue:#474e9f;--sun:#ffd23f;--red:#ff6a4d;--night:#1d1f3d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ul{margin:0}ul{padding:0;list-style:none}
+h1,h2{font-weight:700;line-height:1.08;text-wrap:balance}h1,.fun h2{font-family:"Pixelify Sans",Figtree,sans-serif;font-weight:600}
+h1{font-size:clamp(44px,8vw,68px)}h2{font-size:clamp(30px,4.4vw,44px);max-width:24ch}
+h3{font-size:20px;line-height:1.25}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(48px,7vw,88px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+.lead{margin-top:16px;max-width:62ch}
+header{background:var(--blue);color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:10px max(5vw,16px)}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center;padding:20px max(5vw,16px) 28px}
+.hero .in{display:contents}.hero p{max-width:54ch;margin-top:14px;font-size:18px}
+.hero img{width:clamp(110px,20vw,210px);height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 38%;border:6px solid #fff;box-shadow:8px 8px 0 var(--sun);margin-right:8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;background:var(--sun);color:var(--night);font-weight:700;text-decoration:none;margin-top:20px}
+.btn:hover{background:#fff}
+@media(min-width:1240px){nav,.hero{padding-inline:calc(50vw - 580px)}}
+#view{position:relative;height:330px;overflow:hidden;background:linear-gradient(transparent 288px,var(--night) 288px)}
+#world{position:absolute;left:0;top:0;width:1392px;height:330px;transition:transform .7s}
+#world svg{display:block}
+#me{position:absolute;left:0;top:192px;transition:transform .7s linear}
+#me.walk svg{animation:hop .18s steps(2) infinite}@keyframes hop{50%{transform:translateY(-6px)}}
+.st{position:absolute;top:80px;height:208px;background:none;border:0;cursor:pointer;padding:0}
+.box{background:var(--night);color:#fff;padding:0 max(5vw,16px) 28px}
+.box .in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;border:4px solid #fff;padding:14px 16px;min-height:112px}
+.box button{width:48px;height:48px;border:0;background:var(--sun);color:var(--night);font:700 22px Figtree,sans-serif;cursor:pointer}.box button:hover{background:#fff}
+.box b{display:block;color:var(--sun)}
+.sun{background:var(--sun);color:var(--night)}
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);margin-top:32px}
+.where{background:var(--night);color:#fff;padding:28px}.where h3{font-size:clamp(24px,3vw,30px);line-height:1.1}
+.where dl{display:grid;gap:14px;margin-top:22px}.where dt{color:#b9bbd8;font-size:15px}.where dd{font-weight:700;font-size:18px}
+.place{display:flex;align-items:center;gap:10px;color:var(--sun);font-size:24px!important}.place svg{width:18px;height:22px;flex:none}
+.what{background:#fff;padding:28px}.tag{font-weight:700;font-size:20px}
+.mis>li{padding:16px 0;border-top:2px solid #d9dbf2}.mis>li:first-child{border:0}.mis>li:last-child{padding-bottom:0}h4{margin:0;font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.chips li{background:var(--blue);color:#fff;font-weight:700;font-size:15px;padding:4px 12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}.two .lead{font-size:20px}.edu li{margin-top:20px}
+.blue{background:var(--blue);color:#fff}
+.fun{display:grid;grid-template-columns:1fr 1fr;background:var(--red);color:var(--night)}
+.fun>div{padding:clamp(40px,6vw,72px) max(5vw,16px)}.fun>div:nth-child(2){background:var(--sun)}.fun>div:nth-child(3){background:#aeb4ec}.fun>div:nth-child(4){background:#fff}
+.fun svg{width:150px;height:auto;display:block;margin-bottom:24px}.fun p{max-width:46ch;margin-top:12px}
+#contact{background:var(--night);color:#fff}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.hero img{grid-row:1}.two,.fun{grid-template-columns:minmax(0,1fr)}.box .in{grid-template-columns:1fr 1fr}.box p{grid-column:1/-1;grid-row:1;min-height:135px}.box button{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:24px;margin-top:32px}.cards>div{background:var(--blue);padding:28px}
+.cards p{font-size:clamp(20px,2.6vw,28px);font-weight:700;overflow-wrap:anywhere;margin-top:6px}.acts{display:flex;flex-wrap:wrap;gap:0 12px}
+button.btn{border:0;font:700 17px Figtree,sans-serif;cursor:pointer}.alt{background:#fff;color:var(--night)}.alt:hover{background:var(--sun)}.permis{display:block;margin-top:12px;font-size:18px}
+nav a:last-child{background:var(--sun);color:var(--night);padding:0 16px;font-weight:700}
+@media(max-width:640px){.job{grid-template-columns:minmax(0,1fr)}.where,.what{padding:22px 18px}}
+.steps{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end}
+.steps li{padding:14px 18px;display:grid;align-content:start}.steps b{font-size:22px}
+.steps li:nth-child(1){background:#fff;min-height:96px}.steps li:nth-child(2){background:#aeb4ec;min-height:136px}.steps li:nth-child(3){background:var(--blue);color:#fff;min-height:176px}
+@media(max-width:640px){.steps li{padding:12px 10px}.steps b{font-size:18px}.steps span{font-size:15px;line-height:1.35}}
+[hidden]{display:none!important}
+.dark{background:var(--blue);color:#fff}.dark:hover{background:var(--night)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;margin-top:32px}
+.feat a{background:var(--blue);color:#fff;text-decoration:none;display:flex;flex-direction:column}.feat a:hover h3,.feat a:hover b{text-decoration:underline;text-underline-offset:4px}
+.feat a>div{padding:26px;display:flex;flex-direction:column;flex:1}.feat h3{font-size:24px}.feat p{margin-top:8px}.feat b{margin-top:auto;padding-top:20px;color:var(--sun)}
+.draw{display:block;width:100%;height:auto;aspect-ratio:80/57;background:var(--night)}.draw text{font:700 3.2px Figtree,sans-serif;fill:#fff;text-anchor:middle}
+.feat .chips,.full .chips{margin-top:16px}.feat .chips li,.full .chips li{background:var(--sun);color:var(--night)}
+.lil{background:#aeb4ec;color:var(--night)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:24px;margin-top:32px}
+.skills article{background:#fff;padding:28px}.top{display:flex;align-items:center;gap:18px}.top svg{width:72px;flex:none}.top h3{font-size:clamp(22px,2.6vw,28px);line-height:1.1}
+.techs{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.techs li{background:var(--blue);color:#fff;font-weight:700;font-size:20px;padding:8px 16px}
+.know li{position:relative;padding:7px 0 7px 26px;font-size:18px}.know li::before{content:"";position:absolute;left:0;top:15px;width:12px;height:12px;background:var(--red)}
+.lang{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:24px;margin-top:24px}.lang div{background:var(--night);color:#fff;padding:22px 28px}.lang dt{font-size:26px;font-weight:700;color:var(--sun)}.lang dd{font-size:18px}
+.phead{background:var(--blue);color:#fff;padding:20px max(5vw,16px) 56px}.back{display:inline-flex;align-items:center;min-height:44px;margin-bottom:20px}
+.full{scroll-margin-top:16px}.full+.full{margin-top:72px;border-top:3px solid var(--line);padding-top:64px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:28px 40px;margin-top:28px}.row h3{margin-top:22px}.row h3:first-child{margin-top:0}.row p,.row .know{margin-top:6px}
+#cv{background:#474e9f;padding-bottom:56px}#cv .phead{padding-bottom:0}
+.sheet{max-width:900px;margin:auto;width:calc(100% - 32px);background:#fff;color:#1d1f3d;font-size:16px;line-height:1.5;padding:clamp(24px,5vw,56px) clamp(20px,6vw,64px)}
+.sheet h1{font:700 40px/1.1 Figtree,system-ui,sans-serif}.role{font-size:22px;font-weight:700;color:#474e9f;margin:4px 0}
+.sheet h2{max-width:none;font-size:22px;color:#474e9f;border-bottom:2px solid #474e9f;padding-bottom:4px;margin:28px 0 12px}
+.sheet h3{font-size:18px;margin-top:18px}.sheet h2+h3{margin-top:0}.sheet .m{font-weight:500}.sheet ul{list-style:disc;padding-left:22px}
+.hero .alt{margin-left:8px}
+.cvbar{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;max-width:900px;margin:0 auto 24px}.cvbar .back{margin:0}.cvbar .btn{margin:0}#dlmsg{max-width:900px;margin:0 auto}#dlmsg:not(:empty){margin-bottom:20px}
+</style></head><body>
+<header>
+<nav aria-label="Sections"><a href="#experience">Expérience</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#formation">Formation</a><a href="#loisirs">Loisirs</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
+<div id="top"><div class="hero"><div><h1>Mywin Sok</h1>
+<p>Technicien réseaux à Lyon. D'abord alternant, aujourd'hui en CDI, je gère le support de niveau 2 et je crée des solutions pour les entreprises que j'accompagne. Je souhaite maintenant participer à de plus gros projets.</p>
+<a class="btn" href="#contact">Me contacter</a> <a class="btn alt" href="#cv">Voir mon CV</a></div>
+<img src="portrait.jpg" alt="Portrait de Mywin Sok" width="640" height="853"></div>
+<div id="view"><div id="world"></div></div>
+<div class="box"><div class="in"><button id="prev" aria-label="Étape précédente">←</button><p id="say" aria-live="polite"><b>Septembre 2024 à aujourd'hui, CDI chez MACROSS Informatique</b>Support de niveau 2 et création de solutions pour les clients.</p><button id="next" aria-label="Étape suivante">→</button></div></div>
+</div></header>
+<main id="home">
+<section class="band sun" id="experience"><div class="in">
+<h2>Expérience</h2><p class="lead">Stagiaire, alternant, puis technicien en CDI dans la même entreprise, avec plus d'autonomie à chaque étape.</p>
+<ol class="steps">
+<li><b>Stage</b><span>Je découvre le métier</span></li>
+<li><b>Alternance</b><span>Je résous, encadré puis autonome</span></li>
+<li><b>CDI</b><span>Je propose et je crée des solutions</span></li>
+</ol>
+<article class="job"><div class="where"><h3>Technicien réseaux, en CDI</h3><dl>
+<div><dt>Entreprise</dt><dd>MACROSS Informatique</dd></div><div><dt>Lieu</dt><dd class="place"><svg viewBox="0 0 9 11" shape-rendering="crispEdges" aria-hidden="true"><path fill="#ff6a4d" d="M2 0h5v1h1v1h1v3H8v2H7v2H6v1H5v1H4v-1H3V9H2V7H1V5H0V2h1V1h1z"/><path fill="#fff" d="M3 2h3v3H3z"/></svg>Lyon</dd></div><div><dt>Période</dt><dd>Septembre 2024 à aujourd'hui</dd></div></dl></div>
+<div class="what"><p class="tag">Missions et technologies</p><ul class="mis"><li><h4>Proposer et créer des solutions</h4><p>Le client arrive avec une idée en tête. Je l'aide à la préciser et je lui propose une solution adaptée.</p></li><li><h4>Guider les techniciens itinérants</h4><p>Pendant les installations, j'accompagne les techniciens présents sur place.</p></li><li><h4>Support de niveau 2</h4><p>Je traite en autonomie des incidents qui demandent une analyse plus poussée, à distance ou sur site.</p><ul class="chips" aria-label="Technologies"><li>Microsoft</li><li>Azure Active Directory</li></ul></li><li><h4>Infrastructure réseau</h4><p>Mise en place de réseaux chez les clients et modification d'installations existantes.</p><ul class="chips" aria-label="Technologies"><li>Cisco</li><li>Huawei</li></ul></li><li><h4>Maintenance des équipements</h4><p>Serveurs, NAS et pare-feu, au sein de différentes entreprises.</p><ul class="chips" aria-label="Technologies"><li>Fortinet</li><li>Synology</li></ul></li></ul></div></article>
+<article class="job"><div class="where"><h3>Technicien réseaux, en alternance</h3><dl>
+<div><dt>Entreprise</dt><dd>MACROSS Informatique</dd></div><div><dt>Lieu</dt><dd class="place"><svg viewBox="0 0 9 11" shape-rendering="crispEdges" aria-hidden="true"><path fill="#ff6a4d" d="M2 0h5v1h1v1h1v3H8v2H7v2H6v1H5v1H4v-1H3V9H2V7H1V5H0V2h1V1h1z"/><path fill="#fff" d="M3 2h3v3H3z"/></svg>Lyon</dd></div><div><dt>Période</dt><dd>Août 2022 à septembre 2024</dd></div></dl></div>
+<div class="what"><p class="tag">Missions et technologies</p><ul class="mis"><li><h4>Tickets de base</h4><p>Des problèmes courants, surtout sur des environnements Microsoft. Par exemple : « Pourquoi mon ordinateur est-il lent ? » Je cherche la cause et je règle le problème.</p><ul class="chips" aria-label="Technologies"><li>Microsoft</li></ul></li><li><h4>Montée en autonomie</h4><p>D'abord guidé dans mes tâches, j'ai peu à peu géré mes interventions seul.</p></li><li><h4>Clients et atelier</h4><p>Prise en charge des clients et réparation de Mac.</p><ul class="chips" aria-label="Technologies"><li>Mac</li></ul></li></ul></div></article>
+<article class="job"><div class="where"><h3>Stagiaire</h3><dl>
+<div><dt>Entreprise</dt><dd>MACROSS Informatique</dd></div><div><dt>Lieu</dt><dd class="place"><svg viewBox="0 0 9 11" shape-rendering="crispEdges" aria-hidden="true"><path fill="#ff6a4d" d="M2 0h5v1h1v1h1v3H8v2H7v2H6v1H5v1H4v-1H3V9H2V7H1V5H0V2h1V1h1z"/><path fill="#fff" d="M3 2h3v3H3z"/></svg>Lyon</dd></div><div><dt>Période</dt><dd>Février à avril 2022</dd></div></dl></div>
+<div class="what"><p class="tag">Missions et technologies</p><ul class="mis"><li><h4>SAV et clientèle</h4><p>Traitement des produits défectueux et accueil des clients.</p></li><li><h4>Atelier</h4><p>Montage de PC.</p><ul class="chips" aria-label="Technologies"><li>Matériel PC</li></ul></li></ul></div></article>
+</div></section>
+<section class="band" id="projets"><div class="in">
+<h2>Projets notables</h2><p class="lead">Des demandes complexes, dont j'ai imaginé puis réalisé la solution.</p>
+<div class="feat" id="feat"></div>
+<a class="btn dark" href="#tous-les-projets">Voir tous les projets en détail</a>
+</div></section>
+<section class="band lil" id="competences"><div class="in"><h2>Compétences</h2>
+<div class="skills">
+<article><div class="top"><svg id="iNet" viewBox="0 0 16 14" aria-hidden="true"></svg><h3>Réseau et sécurité</h3></div><ul class="techs" aria-label="Technologies"><li>Cisco</li><li>Huawei</li><li>Fortinet</li></ul><ul class="know"><li>Installation et évolution de réseaux</li><li>Réseaux isolés (VLAN) et Wi-Fi 6</li><li>Pare-feu</li></ul></article>
+<article><div class="top"><svg id="iNas" viewBox="0 0 16 14" aria-hidden="true"></svg><h3>Serveurs et stockage</h3></div><ul class="techs" aria-label="Technologies"><li>NAS Synology</li></ul><ul class="know"><li>Maintenance de serveurs</li><li>Partage de fichiers</li><li>Gestion des droits sur les dossiers</li></ul></article>
+<article><div class="top"><svg id="iPc" viewBox="0 0 16 14" aria-hidden="true"></svg><h3>Microsoft et support</h3></div><ul class="techs" aria-label="Technologies"><li>Microsoft</li><li>Azure Active Directory</li></ul><ul class="know"><li>Support de niveau 2</li><li>Dépannage à distance et sur site</li><li>Comptes et accès (Microsoft Entra ID)</li></ul></article>
+<article><div class="top"><svg id="iTool" viewBox="0 0 16 14" aria-hidden="true"></svg><h3>Matériel et accompagnement</h3></div><ul class="techs" aria-label="Technologies"><li>PC</li><li>Mac</li></ul><ul class="know"><li>Montage de PC et réparation de Mac</li><li>Relation client</li><li>Accompagnement de techniciens</li></ul></article>
+</div>
+<dl class="lang"><div><dt>Français</dt><dd>Langue maternelle</dd></div><div><dt>Anglais</dt><dd>Niveau professionnel, pratiqué avec des clients anglophones</dd></div></dl>
+</div></section>
+<section class="band blue" id="formation"><div class="in two">
+<div><h2>Formation</h2><ul class="edu">
+<li><h3>BTS TIIS, Isitech</h3><p>Technicien Infrastructure Informatique Sécurité<br>En alternance chez MACROSS Informatique<br>Lyon, 2022 à 2024</p></li>
+<li><h3>FCIL, Lycée Carriat</h3><p>Formation Complémentaire d'Initiative Locale<br>Bourg-en-Bresse, 2021 à 2022</p></li></ul></div>
+<div><h2>La suite</h2><p class="lead">Je suis passé des tickets de base à la création de solutions. Je guide déjà des techniciens pendant les installations. Je veux continuer sur de plus gros projets, avec davantage de décisions et de responsabilités. À terme, j'aimerais gérer une équipe.</p></div>
+</div></section>
+<section id="loisirs" aria-label="Loisirs"><div class="fun">
+<div><svg id="pad" viewBox="0 0 25 17" aria-hidden="true"></svg><h2>Jeux vidéo</h2><p>Observer, tester, comprendre pourquoi ça bloque, recommencer autrement. Comme dans un dépannage.</p></div>
+<div><svg id="wok" viewBox="0 0 25 17" aria-hidden="true"></svg><h2>Cuisine</h2><p>Tout préparer avant d'allumer le feu, goûter, ajuster, puis partager.</p></div>
+<div><svg id="bad" viewBox="0 0 25 17" aria-hidden="true"></svg><h2>Badminton</h2><p>Des échanges rapides, où il faut rester attentif et décider vite.</p></div>
+<div><svg id="trip" viewBox="0 0 25 17" aria-hidden="true"></svg><h2>Voyage</h2><p>Découvrir d'autres lieux, d'autres façons de vivre et, bien sûr, d'autres cuisines.</p></div>
+</div></section>
+<section class="band" id="contact"><div class="in">
+<h2>Me contacter</h2><p class="lead">Un poste, un projet ou une question ? Écrivez-moi directement.</p>
+<div class="cards">
+<div><h3>E-mail</h3><p id="mail">Mywinsokpro@gmail.com</p><div class="acts"><a class="btn" href="mailto:Mywinsokpro@gmail.com?subject=Prise%20de%20contact%20depuis%20votre%20portfolio">Écrire un e-mail</a><button class="btn alt" id="copymail" data-copy="mail">Copier</button></div></div>
+<div><h3>Localisation</h3><p>Lyon 9e</p><span class="permis">Titulaire du permis B</span></div>
+</div>
+</div></section>
+</main>
+<main id="cv" hidden><div class="phead"><div class="in"><div class="cvbar"><a class="back" href="#accueil">← Retour à l'accueil</a><a class="btn" id="dl" href="CV_Mywin_Sok.pdf" download="CV_Mywin_Sok.pdf">Télécharger le CV en PDF</a></div><p id="dlmsg" role="status"></p></div></div>
+<div class="sheet"><h1>Mywin Sok</h1><p class="role">Technicien réseaux</p><p>E-mail : Mywinsokpro@gmail.com | Lyon 9e | Permis B</p>
+<h2>Profil</h2><p>D'abord alternant, aujourd'hui en CDI, je gère le support de niveau 2 (N2) et je crée des solutions pour les entreprises que j'accompagne. Je souhaite participer à de plus gros projets et, à terme, gérer une équipe.</p>
+<h2>Compétences</h2>
+<p><b>Réseau et sécurité :</b> Cisco, Huawei, Fortinet, VLAN, Wi-Fi 6, pare-feu (firewall)</p>
+<p><b>Serveurs et stockage :</b> maintenance de serveurs, NAS Synology, gestion des droits d'accès</p>
+<p><b>Microsoft et support :</b> environnement Microsoft, Azure Active Directory (Azure AD, Microsoft Entra ID), support de niveau 2, dépannage à distance et sur site</p>
+<p><b>Matériel et clients :</b> montage de PC, réparation de Mac, relation client, accompagnement de techniciens</p>
+<h2>Expérience professionnelle</h2>
+<h3>Technicien réseaux (CDI)</h3><p class="m">MACROSS Informatique, Lyon | Septembre 2024 à aujourd'hui</p><ul><li>Proposition et création de solutions à partir du besoin du client</li><li>Support de niveau 2 en autonomie, à distance et sur site</li><li>Mise en place et évolution d'infrastructures réseau</li><li>Maintenance de serveurs, NAS et pare-feu dans différentes entreprises</li><li>Accompagnement des techniciens itinérants pendant les installations</li></ul><p>Technologies : Cisco, Huawei, Fortinet, Synology, Microsoft, Azure Active Directory</p><h3>Technicien réseaux (alternance)</h3><p class="m">MACROSS Informatique, Lyon | Août 2022 à septembre 2024</p><ul><li>Résolution des tickets de base, surtout sur des environnements Microsoft</li><li>Passage progressif d'interventions guidées à des interventions en autonomie</li><li>Prise en charge des clients et réparation de Mac</li></ul><h3>Stagiaire</h3><p class="m">MACROSS Informatique, Lyon | Février 2022 à avril 2022</p><ul><li>SAV des produits défectueux, accueil des clients et montage de PC</li></ul>
+<h2>Projets</h2><h3>Passage de 29 bornes en Wi-Fi 6</h3><p>Remplacement de 28 bornes et ajout d'une autre, avec une seule journée prévue. Réseaux séparés par VLAN (invités, données, prestataires) et résolution d'un problème d'adressage IP le jour J. Technologies : Huawei, Wi-Fi 6, VLAN, Fortinet, Extreme Networks.</p>
+<h3>Réseau isolé pour un espace de coworking</h3><p>Chaque occupant a son réseau isolé, avec accès à la seule imprimante commune. Le NAS est réservé au propriétaire, en Wi-Fi depuis son téléphone et son ordinateur. Technologies : NAS Synology, pare-feu Huawei, Wi-Fi.</p>
+<h3>Droits d'accès sur un NAS partagé</h3><p>Droits précis sur un grand nombre de dossiers. Les utilisateurs, non techniciens, arrivent directement aux dossiers utiles. Technologies : NAS Synology, gestion des droits.</p>
+<h2>Formation</h2><h3>BTS TIIS, Technicien Infrastructure Informatique Sécurité (alternance)</h3><p class="m">Isitech, Lyon | 2022 à 2024</p>
+<h3>FCIL, Formation Complémentaire d'Initiative Locale</h3><p class="m">Lycée Carriat, Bourg-en-Bresse | 2021 à 2022</p>
+<h2>Langues</h2><p>Français : langue maternelle</p><p>Anglais : niveau professionnel, pratiqué avec des clients anglophones</p>
+<h2>Centres d'intérêt</h2><p>Jeux vidéo, cuisine, badminton, voyage</p></div></main>
+<main id="tous-les-projets" hidden><div class="phead"><div class="in"><a class="back" href="#projets">← Retour à l'accueil</a><h1>Tous les projets</h1><p class="lead">Pour chacun : la demande du client, ce qui la rendait complexe et la solution que j'ai mise en place.</p></div></div>
+<div class="band"><div class="in" id="liste"></div></div>
+<div class="band blue"><div class="in"><h2>Envie d'en savoir plus ?</h2><p class="lead">Écrivez-moi pour parler de ces projets ou d'un poste.</p><a class="btn" href="#contact">Me contacter</a></div></div></main>
+<script>{
+const $=i=>document.getElementById(i), r=(x,y,w,h,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`;
+const N='#1d1f3d',W='#fff',S='#ffd23f',T='#ff6a4d',F='#6068b8',G='#535aac',L='#aeb4ec',M='#33376f';
+// Décor : une unité = 6 px, sol à y=48
+let s='';
+// Lyon au loin : collines, Fourvière, tour Part-Dieu
+[[0,40,232],[8,37,70],[16,34,52],[24,32,36],[120,37,80],[136,35,50]].forEach(([x,y,w])=>s+=r(x,y,w,48-y,G));
+s+=r(32,21,22,11,F)+[30,38,46,54].map(x=>r(x,14,3,18,F)+r(x+1,12,1,2,F)).join('')+r(41,17,5,4,F);
+s+=r(146,16,9,20,F)+r(147,13,7,3,F)+r(148,10,5,3,F)+r(149,7,3,3,F);
+s+=[[84,30,8],[93,26,7],[101,32,9],[112,29,6],[160,30,8],[170,33,9]].map(([x,y,w])=>r(x,y,w,48-y,F)).join('');
+// Lycée
+s+=r(8,28,26,20,W)+r(6,26,30,3,T)+r(17,21,8,5,W)+r(16,19,10,2,T)+r(20,22,2,3,N)+[10,14,25,29].map(x=>r(x,32,3,4,L)+r(x,39,3,4,L)).join('')+r(19,39,4,9,M);
+// Établi de stage : PC ouvert
+s+=r(46,38,28,2,S)+r(48,40,2,8,S)+r(70,40,2,8,S)+r(50,25,10,13,N)+r(51,26,8,11,M)+r(52,27,4,4,L)+r(53,28,2,2,N)+r(52,33,6,1,T)+r(52,35,6,1,S)+r(63,28,10,7,N)+r(64,29,8,5,L)+r(67,35,2,3,N);
+// Baie réseau
+s+=r(88,14,22,34,N)+r(90,16,18,30,M);
+for(let i=0;i<7;i++){s+=r(91,17+i*4,16,3,i%3==1?L:W)+[0,1,2].map(k=>r(92+k*2,18+i*4,1,1,[T,S,N][(i+k)%3])).join('')+r(100,18+i*4,6,1,N)}
+s+=r(110,22,3,1,T)+r(112,22,1,25,T)+r(112,47,14,1,T);
+// Poste en CDI : bureau et bouclier
+s+=r(126,38,26,2,W)+r(128,40,2,8,W)+r(148,40,2,8,W)+r(130,22,18,13,N)+r(131,23,16,11,L)+r(137,35,4,3,N)+r(136,24,6,5,T)+r(137,29,4,2,T)+r(138,31,2,1,T)+r(138,25,2,3,W);
+// Cuisine et borne d'arcade
+s+=r(162,36,18,12,W)+r(161,34,20,2,N)+r(164,39,7,6,M)+r(174,39,3,1,T)+r(174,42,3,1,N)+r(164,30,12,2,N)+r(166,32,8,1,N)+r(176,29,6,1,N)+r(166,29,2,1,T)+r(169,28,3,2,S)+r(173,29,2,1,T)+r(167,23,1,3,W)+r(170,20,1,4,W)+r(173,24,1,2,W);
+s+=r(185,20,12,28,T)+r(186,22,10,3,S)+r(186,27,10,8,N)+r(188,29,2,2,S)+r(192,32,2,2,L)+r(184,37,14,2,W)+r(187,36,1,1,N)+r(193,36,2,1,S);
+// Grand projet : immeuble en chantier et grue
+s+=r(208,22,18,26,W)+[25,31,37].map(y=>[210,215,220].map(x=>r(x,y,3,3,y<30?L:M)).join('')).join('')+r(214,42,6,6,N)+r(208,20,2,2,L)+r(213,19,2,3,L)+r(224,20,2,2,L);
+s+=r(227,8,2,40,S)+r(204,8,28,2,S)+r(226,5,4,3,T)+r(211,10,1,5,N)+r(209,15,5,3,T);
+s+=r(0,48,232,7,N)+r(0,48,232,1,L);
+$('world').innerHTML=`<svg width="1392" height="330" viewBox="0 0 232 55" shape-rendering="crispEdges" aria-hidden="true">${s}</svg>`;
+// Personnage
+const map=['...HHHHH...','..HHHHHHH..','..HHHHHHH..','..HSSSHSH..','..SNSSNSS..','..SSSSSSS..','...SSSSS...','..BBBBBBB..','.BBBBBBBBB.','.BBBBBBBBB.','.SBBBBBBBS.','..PPPPPPP..','..PPP.PPP..','..PPP.PPP..','..PPP.PPP..','..WWW.WWW..'];
+const col={H:'#0d0d18',S:'#f0c09a',N:'#0d0d18',B:'#cfc4b2',P:'#33376f',W:'#fff'};
+const me=document.createElement('div');me.id='me';
+me.innerHTML=`<svg width="66" height="96" viewBox="0 0 11 16" shape-rendering="crispEdges" aria-hidden="true">${map.flatMap((l,y)=>[...l].map((c,x)=>col[c]?r(x,y,1,1,col[c]):'')).join('')}</svg>`;
+$('world').append(me);
+const st=[[36,8,28,'2021 à 2022, Lycée Carriat','Formation complémentaire (FCIL) à Bourg-en-Bresse.'],
+[76,46,28,'Février à avril 2022, stage chez MACROSS Informatique','SAV, clientèle et montage de PC.'],
+[114,88,24,'Août 2022 à septembre 2024, alternance chez MACROSS Informatique','Des premiers tickets à l’autonomie, en parallèle du BTS TIIS chez Isitech.'],
+[150,126,24,"Septembre 2024 à aujourd'hui, CDI chez MACROSS Informatique",'Support de niveau 2 et création de solutions pour les clients.'],
+[176,162,36,'Pause : cuisine et jeux vidéo','Une recette ou une partie, selon la soirée.'],
+[196,204,26,'Prochaine étape : de plus gros projets','Prendre part à des projets plus importants, avec plus de responsabilités.']];
+let at=3,tm;
+const cam=()=>{const v=$('view').clientWidth,x=st[at][0]*6+33;$('world').style.transform=`translateX(${v>=1392?(v-1392)/2:Math.min(0,Math.max(v-1392,v/2-x))}px)`};
+const go=(i,first)=>{at=i;const [x,,,t,d]=st[i];me.style.transform=`translateX(${x*6}px)`;cam();$('prev').disabled=!i;$('next').disabled=i==st.length-1;
+[$('prev'),$('next')].forEach(b=>b.style.opacity=b.disabled?.35:1);
+if(first)return;const b=document.createElement('b');b.textContent=t;$('say').replaceChildren(b,d);me.className='walk';clearTimeout(tm);tm=setTimeout(()=>me.className='',700)};
+st.forEach(([,x,w,t],i)=>{const b=document.createElement('button');b.className='st';b.style.cssText=`left:${x*6}px;width:${w*6}px`;b.ariaLabel=t;b.tabIndex=-1;b.onclick=()=>go(i);$('world').append(b)});
+$('prev').onclick=()=>go(Math.max(0,at-1));$('next').onclick=()=>go(Math.min(st.length-1,at+1));
+go(3,true);const ro=new ResizeObserver(cam);ro.observe($('view'));
+$('view').onscroll=()=>$('view').scrollLeft=0;
+// Icônes des loisirs
+$('pad').innerHTML=r(4,3,17,9,N)+r(2,5,21,7,N)+r(1,8,6,7,N)+r(18,8,6,7,N)+r(6,5,2,6,W)+r(4,7,6,2,W)+r(17,5,2,2,S)+r(19,7,2,2,T)+r(15,7,2,2,W)+r(17,9,2,2,L)+r(11,6,3,1,F);
+$('wok').innerHTML=r(2,8,17,3,N)+r(4,11,13,2,N)+r(6,13,9,1,N)+r(19,8,6,2,N)+r(4,7,3,1,T)+r(7,6,4,2,W)+r(8,6,2,1,T)+r(12,7,4,1,'#4f8f4a')+r(6,1,1,3,W)+r(10,0,1,4,W)+r(14,1,1,3,W)+r(6,15,2,2,T)+r(10,15,2,2,T)+r(14,15,2,2,T);
+$('bad').innerHTML=r(3,1,8,1,N)+r(2,2,1,7,N)+r(11,2,1,7,N)+r(3,9,8,1,N)+r(3,2,8,7,W)+[5,8].map(x=>r(x,2,1,7,F)).join('')+[4,6].map(y=>r(3,y,8,1,F)).join('')+r(6,10,2,2,N)+r(6,12,2,5,T)+r(16,3,7,2,W)+r(17,5,5,2,W)+r(18,3,1,4,F)+r(20,3,1,4,F)+r(18,7,3,1,T)+r(18,8,3,2,N);
+$('trip').innerHTML=r(8,1,7,1,N)+r(8,2,1,3,N)+r(14,2,1,3,N)+r(2,5,19,11,N)+r(3,6,17,9,T)+r(6,6,1,9,N)+r(16,6,1,9,N)+r(8,8,3,3,S)+r(12,10,3,3,L)+r(4,16,2,1,N)+r(17,16,2,1,N);
+// Schémas des projets
+const pc=(x,y)=>r(x,y,12,8,W)+r(x+1,y+1,10,6,L)+r(x+5,y+8,2,2,W)+r(x+3,y+10,6,1,W);
+const lock=(x,y)=>r(x+1,y,3,1,S)+r(x,y+1,1,2,S)+r(x+4,y+1,1,2,S)+r(x-1,y+3,7,5,S)+r(x+2,y+5,1,2,N);
+const dash=(x,y,w,h,c)=>{let o='';for(let i=0;i<w;i+=3)o+=r(x+i,y,2,1,c)+r(x+i,y+h-1,2,1,c);for(let i=0;i<h;i+=3)o+=r(x,y+i,1,2,c)+r(x+w-1,y+i,1,2,c);return o};
+const txt=(x,y,t)=>`<text x="${x}" y="${y}">${t}</text>`;
+const cow=r(18,10,16,1,W)+r(46,10,16,1,L)
++r(8,4,8,4,W)+r(6,7,12,5,L)+r(8,10,8,4,W)+r(15,8,1,1,T)+txt(12,19.5,'Imprimante')
++r(33,6,14,10,T)+r(33,9,14,1,N)+r(33,13,14,1,N)+[[37,6,3],[43,6,3],[40,10,3],[36,14,2],[43,14,2]].map(([x,y,h])=>r(x,y,1,h,N)).join('')+txt(40,4.4,'Pare-feu Huawei')
++r(60,3,14,12,W)+[62,66,70].map(x=>r(x,5,3,7,N)+r(x+1,6,1,1,S)).join('')+r(62,13,2,1,T)+lock(72,6)+txt(66,19.5,'NAS Synology')
++[[15.5,'Occupant 1'],[40.5,'Occupant 2'],[65.5,'Propriétaire']].map(([x,t])=>txt(x,55,t)).join('')
++[[4,T,35],[29,S,40],[54,L,44]].map(([x,c,p])=>r(p,16,1,6,c)+r(Math.min(p,x+11),22,Math.abs(x+11-p)+1,1,c)+r(x+11,22,1,3,c)+dash(x,25,23,26,c)
++r(x+10,28,3,1,c)+r(x+8,30,7,1,c)+r(x+6,32,11,1,c)+pc(x+2,36)+r(x+16,35,5,9,W)+r(x+17,36,3,6,L)+r(x+18,43,1,1,N)).join('');
+const dos=(x,y,c)=>r(x,y,5,2,c)+r(x,y+1,12,8,c)+r(x,y+3,12,1,N), ok=(x,y)=>r(x,y,12,9,S)+[[3,4],[4,5],[5,6],[6,5],[7,4],[8,3]].map(([a,b])=>r(x+a,y+b-1,1,2,N)).join(''), no=(x,y)=>r(x,y,12,9,M)+r(x+3,y+4,6,1,L);
+const droits=[[27,T],[44,W],[61,L]].map(([x,c])=>r(x+4,2,4,4,'#f0c09a')+r(x+4,2,4,1,'#0d0d18')+r(x+2,7,8,4,c)).join('')
++[[14,'101'],[27,'010'],[40,'011']].map(([y,d])=>dos(8,y,S)+[...d].map((v,k)=>(+v?ok:no)(27+k*17,y)).join('')).join('');
+// 28 bornes remplacées (blanc) et 1 ajoutée (jaune)
+const borne=(x,y,c)=>r(x+2,y,2,1,c)+r(x+1,y+2,4,1,c)+r(x,y+4,6,2,c)+r(x+4,y+4,1,1,T);
+const bornes=r(6,3,16,10,T)+r(6,6,16,1,N)+r(6,10,16,1,N)+[[11,3,3],[17,3,3],[14,7,3],[9,11,2],[18,11,2]].map(([x,y,h])=>r(x,y,1,h,N)).join('')+txt(15,17.5,'Pare-feu Fortinet')
++[[5,T],[8,S],[11,L]].map(([y,c])=>r(22,y-1,28,1,c)).join('')
++[2,6,10].map(y=>r(50,y,24,3,W)+[52,55,58,61,64].map(x=>r(x,y+1,2,1,N)).join('')+r(71,y+1,1,1,T)).join('')+txt(62,17.5,'Switchs')
++[...Array(29)].map((_,i)=>borne(3+i%10*7.5,22+(i/10|0)*10,i==28?S:W)).join('')+txt(40,54.5,'28 bornes remplacées, 1 ajoutée');
+// ---- PROJETS : ajouter un bloc { } ici pour ajouter un projet. ----
+// accueil:true l'affiche aussi sur la page d'accueil ; dessin est facultatif.
+const PROJETS=[
+{id:'wifi-6',accueil:true,titre:'Passage de 29 bornes en <span style="white-space:nowrap">Wi-Fi 6</span>',
+ resume:"28 bornes Extreme remplacées par des bornes Huawei, et une ajoutée.",
+ besoin:"Le client voulait moderniser son Wi-Fi avec du Wi-Fi 6 en 5 GHz. Plutôt que de renouveler des licences coûteuses, le choix a été de changer tout le matériel : 28 bornes Extreme remplacées par des bornes Huawei, plus une borne supplémentaire.",
+ complexe:["Une seule journée prévue pour l'intervention","Plusieurs réseaux Wi-Fi à remettre en place, avec des niveaux de sécurité différents","Un imprévu le jour J, malgré les repérages : les nouvelles bornes ne recevaient pas d'adresse IP"],
+ solution:["Des réseaux séparés par VLAN : un accès Internet seul pour les invités, un réseau de données pour l'entreprise et des réseaux dédiés aux prestataires.","Pour l'adressage IP, un passage par le pare-feu Fortinet.","Un repérage des bornes une par une, sur une quinzaine de switchs."],
+ techno:['Huawei','Wi-Fi 6','VLAN','Fortinet','Extreme Networks'],vb:'0 0 80 57',dessin:bornes,
+ alt:"Schéma : un pare-feu Fortinet relié à des switchs par trois réseaux séparés, et 29 bornes Wi-Fi, dont 28 remplacées et 1 ajoutée."},
+{id:'coworking',accueil:true,titre:'Réseau isolé pour un espace de coworking',
+ resume:"Un réseau séparé pour chaque occupant, et un NAS réservé au propriétaire.",
+ besoin:"Le propriétaire loue des places de travail. Chaque personne qui réserve doit pouvoir travailler en sécurité, sans accès au réseau des autres. Il veut aussi passer ses propres fichiers du téléphone à l'ordinateur, en privé.",
+ complexe:["Isoler les occupants les uns des autres","Garder une imprimante commune","Protéger les fichiers du propriétaire"],
+ solution:["Chaque occupant est assigné à un réseau isolé : il n'a accès qu'à celui-ci et à l'imprimante.","Le propriétaire est le seul à accéder au NAS, en Wi-Fi depuis son téléphone et son ordinateur.","Un pare-feu Huawei sépare l'ensemble."],
+ techno:['NAS Synology','Pare-feu Huawei','Wi-Fi'],vb:'0 0 80 57',dessin:cow,
+ alt:"Schéma : un pare-feu Huawei sépare deux places de coworking et le réseau du propriétaire. L'imprimante est commune, le NAS Synology est réservé au propriétaire."},
+{id:'droits-nas',accueil:true,titre:"Droits d'accès sur un NAS partagé",
+ resume:"Des droits précis sur un grand nombre de dossiers, et un accès simple pour les utilisateurs.",
+ besoin:"Donner à chaque utilisateur des droits précis sur les fichiers partagés de l'entreprise.",
+ complexe:["Un grand nombre de dossiers à traiter","Des dossiers rangés en profondeur","Des utilisateurs qui ne sont pas techniciens"],
+ solution:["Chacun arrive directement aux dossiers utiles, avec les droits adaptés.","La partie technique reste invisible pour les utilisateurs."],
+ techno:['NAS Synology','Gestion des droits'],vb:'0 -2 80 57',dessin:droits,
+ alt:"Schéma : un tableau de droits, avec des dossiers en lignes et des utilisateurs en colonnes. Chaque case autorise ou bloque l'accès."},
+];
+const ul=(a,c)=>`<ul class="${c}">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+const dess=p=>p.dessin?`<svg class="draw" viewBox="${p.vb}" role="img" aria-label="${p.alt}">${p.dessin}</svg>`:'';
+$('feat').innerHTML=PROJETS.filter(p=>p.accueil).map(p=>`<a href="#projet-${p.id}">${dess(p)}<div><h3>${p.titre}</h3><p>${p.resume}</p>${ul(p.techno,'chips')}<b>Voir le projet</b></div></a>`).join('');
+$('liste').innerHTML=PROJETS.map(p=>`<article class="full" id="projet-${p.id}"><h2>${p.titre}</h2><div class="row"><div>${dess(p)}${ul(p.techno,'chips')}</div><div><h3>Le besoin</h3><p>${p.besoin}</p><h3>Ce qui était complexe</h3>${ul(p.complexe,'know')}<h3>Ma solution</h3>${ul(p.solution,'know')}</div></div></article>`).join('');
+// Icônes des compétences
+$('iNet').innerHTML=r(5,0,6,4,'#474e9f')+r(7,4,2,3,N)+r(2,6,12,1,N)+r(2,7,1,2,N)+r(13,7,1,2,N)+r(7,7,2,2,N)+r(0,9,5,4,T)+r(6,9,4,4,S)+r(11,9,5,4,T);
+$('iNas').innerHTML=r(1,0,14,13,N)+[2,6,10].map(x=>r(x+.5,2,3,8,L)+r(x+1.5,3,1,1,T)).join('')+r(3,11,2,1,S);
+$('iPc').innerHTML=r(0,0,16,10,N)+r(1,1,14,8,L)+r(4,2,3,3,T)+r(8,2,3,3,S)+r(4,6,3,2,S)+r(8,6,3,2,'#474e9f')+r(7,10,2,2,N)+r(4,12,8,1,N);
+$('iTool').innerHTML=r(1,0,2,3,N)+r(5,0,2,3,N)+r(1,3,6,2,N)+r(3,5,2,8,N)+r(11,0,2,6,'#8b8fb5')+r(10,6,4,7,T)+r(11,7,1,5,S);
+// Accueil, page « Tous les projets » ou CV, selon l'adresse
+let vue;const route=()=>{const h=location.hash.slice(1),v=h==='cv'?'cv':h==='tous-les-projets'||h.startsWith('projet-')?'tous-les-projets':'home';
+const chg=vue!==v;vue=v;$('top').hidden=v!=='home';['home','cv','tous-les-projets'].forEach(i=>$(i).hidden=i!==v);if(v==='home')cam();
+const e=h&&h!==v&&$(h);if(e)e.scrollIntoView({behavior:chg?'instant':'auto'});else if(v!=='home'||chg&&h)scrollTo({top:0,behavior:'instant'})};
+addEventListener('hashchange',route);route();
+// Téléchargement du CV. Sur claude.ai : capacité « downloads ». Ailleurs : simple lien vers le fichier.
+if(window.claude?.use){const dl=$('dl'),msg=t=>$('dlmsg').textContent=t;
+const mail=()=>{dl.textContent='Demander le CV en PDF';dl.removeAttribute('download');dl.href='mailto:Mywinsokpro@gmail.com?subject=Demande%20de%20CV%20en%20PDF';dl.onclick=()=>msg('Écrivez à Mywinsokpro@gmail.com pour recevoir le PDF.')};
+let api,pdf;dl.onclick=e=>{e.preventDefault();msg('Le téléchargement se prépare, réessayez dans un instant.')};
+Promise.all([claude.use('downloads'),fetch('CV_Mywin_Sok.pdf').then(r=>{if(!r.ok)throw 0;return r.blob()})]).then(([a,b])=>{if(!a)return mail();api=a;pdf=b;msg('');
+dl.onclick=async e=>{e.preventDefault();try{await api.save({filename:'CV_Mywin_Sok.pdf',data:pdf});msg('CV téléchargé.')}catch(x){
+if(x?.code==='declined')msg('');else if(x?.code==='rate_limited')msg('Une demande est déjà en cours, réessayez dans un instant.');else{mail();msg("Le téléchargement n'est pas disponible ici. Écrivez à Mywinsokpro@gmail.com pour recevoir le PDF.")}}}}).catch(mail)}
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{const e=$(b.dataset.copy);
+try{await navigator.clipboard.writeText(e.textContent);b.textContent='Copié'}catch{getSelection().selectAllChildren(e);b.textContent='Sélectionné'}
+setTimeout(()=>b.textContent='Copier',2000)});
+}</script></body></html>
